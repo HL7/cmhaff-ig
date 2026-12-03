@@ -10,7 +10,7 @@ const BASE_CANONICAL = "http://hl7.org/ehrs/uv/ehrsfmr2";
 const BASE_CANONICAL_PREFIX = BASE_CANONICAL + "/Requirements/EHRSFMR2-"
 const CANONICAL = "http://hl7.org/ehrs/uv/cmhaffr2";
 const PACKAGE_ID = "hl7.ehrs.uv.cmhaffr2";
-const STANDARDS_STATUS = "informative";
+const STANDARDS_STATUS = "normative";
 const FMID_PREFIX = "CMHAFFR2";
 
 var maxroot;

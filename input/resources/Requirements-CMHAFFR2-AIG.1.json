@@ -9,7 +9,7 @@
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status",
-      "valueCode": "informative"
+      "valueCode": "normative"
     }
   ],
   "name": "AIG_1_AI_Applicability__Intended_Use__and_Inventory",

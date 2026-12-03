@@ -9,7 +9,7 @@
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status",
-      "valueCode": "informative"
+      "valueCode": "normative"
     }
   ],
   "name": "CNA_1_Specifications_for_Conditions_and_Agreements",

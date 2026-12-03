@@ -9,7 +9,7 @@
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status",
-      "valueCode": "informative"
+      "valueCode": "normative"
     }
   ],
   "name": "AIG_3_AI_Data_Governance_and_Data_Rights",

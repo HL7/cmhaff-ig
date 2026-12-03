@@ -9,7 +9,7 @@
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status",
-      "valueCode": "informative"
+      "valueCode": "normative"
     }
   ],
   "name": "AIG_6_Generative_AI_and_AI_Agent_Safety",

@@ -9,7 +9,7 @@
   "extension": [
     {
       "url": "http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status",
-      "valueCode": "informative"
+      "valueCode": "normative"
     }
   ],
   "name": "APU_5_Data_Authenticity__Provenance__and_Associated_Metadata",

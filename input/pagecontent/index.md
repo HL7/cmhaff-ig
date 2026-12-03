@@ -26,7 +26,7 @@ TODO: https://build.fhir.org/ig/HL7/ehrsfm-ig/annexa.html
 | Role  | Name | Organization |
 | --- | --- | --- |
 | **Co-Chair** | Nathan Botts, PhD, MSIS | Westat |
-| **Co-Chair** | Frank Ploeg | UMCG |
+| **Co-Chair** | Frank Ploeg | HL7 Netherlands |
 | **Co-Chair** | Gora Datta | Cal2Cal |
 | **Co-Chair** | Matthew Graham | Mayo Clinic |
 | **Publishing Facilitator** | Michael van der Zel BSc | UMCG |
